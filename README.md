@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0E3B30,100:DA9533&height=180&section=header&text=Khalid%20Omar&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Flutter%20%7C%20Mobile%20Developer&descAlignY=58&descSize=20" alt="Khalid Omar" width="100%" />
+<a href="https://github.com/loda616"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0E3B30,100:DA9533&height=180&section=header&text=Khalid%20Omar&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Flutter%20%7C%20Mobile%20Developer&descAlignY=58&descSize=20" alt="Khalid Omar" width="100%" /></a>
 
 <a href="https://github.com/loda616">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=DA9533&center=true&vCenter=true&width=720&lines=Flutter+Developer;Building+apps+people+actually+use;Sakan+Pro+%7C+Fawa2ly+%7C+sonify;From+Egypt%2C+shipping+to+Saudi+Arabia" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=DA9533&center=true&vCenter=true&width=720&lines=Flutter+Developer;Building+apps+people+actually+use;Monqiz+%7C+Fawa2ly+%7C+sonify;From+Egypt%2C+shipping+to+Saudi+Arabia" alt="Typing animation" />
 </a>
 
 <br/>
@@ -18,35 +18,33 @@
 
 Mobile developer building production Flutter apps end to end: product logic, clean architecture, store release, and the details users actually feel. I work in Arabic and English, and I care about honest UI — no fake surfaces, no invented data, real states for loading, empty, and error.
 
-- Currently building **Sakan Pro** — a real-estate, cars, services, and transportation platform for Egypt, with requests, points, Pro subscriptions, QR codes, and push notifications.
-- Published **Yamizad (يومي زاد)** in Saudi Arabia on Android and iOS.
-- Building **Fawa2ly (فوَّق لي)** — an Arabic card game with a pure deterministic engine, bots, and local multiplayer for up to 6 players.
-- Maintaining **sonify** — a free, open-source, fully offline text-to-speech app (Piper voices via sherpa-onnx, Arabic and English).
-- Front-end team lead on **Monqiz (منقذ)**, a blood-donation platform.
+- Team leader on **[Monqiz (منقذ)](https://github.com/DevHustlers-Community/monqiz)** — a blood-donation platform connecting donors, hospitals, and patients.
+- Published **[Yamizad (يومي زاد)](https://github.com/loda616/yami_zad)** in Saudi Arabia on Android and iOS.
+- Building **[Fawa2ly (فوَّق لي)](https://github.com/loda616/fawa2ly)** — an Arabic card game with a pure deterministic engine, bots, and local multiplayer for up to 6 players.
+- Maintaining **[sonify](https://github.com/loda616/sonify)** — a free, open-source, fully offline text-to-speech app (Piper voices via sherpa-onnx, Arabic and English).
 
 ## Featured Projects
 
 | Project | What it is | Status |
 |---|---|---|
-| **Sakan Pro** | Property, car, service, and transportation marketplace with viewing requests, two-party confirmation, points, and advertiser campaigns | In development, TestFlight |
-| **Yamizad — يومي زاد** | Saudi app published on Google Play and the App Store | Published |
-| **Fawa2ly — فوَّق لي** | Arabic card game: deterministic engine, Nope window, bots, LAN and relay multiplayer | Closed testing |
+| **[Monqiz — منقذ](https://github.com/DevHustlers-Community/monqiz)** | Blood-donation platform connecting donors, hospitals, and patients — team leader | In development |
+| **[Yamizad — يومي زاد](https://github.com/loda616/yami_zad)** | Saudi app published on Google Play and the App Store | Published |
+| **[Fawa2ly — فوَّق لي](https://github.com/loda616/fawa2ly)** | Arabic card game: deterministic engine, Nope window, bots, LAN and relay multiplayer | Closed testing |
 | **[sonify](https://github.com/loda616/sonify)** | Offline text-to-speech, Arabic and English voices, no data collection | Open source, GPL-3.0 |
-| **Monqiz — منقذ** | Blood-donation platform, front-end team lead | In development |
 
 ## Tech Stack
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
-<img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
-<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
-<img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-<img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-<img src="https://img.shields.io/badge/Codemagic-1A1A2E?style=for-the-badge&logo=codemagic&logoColor=white" alt="Codemagic" />
-<img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
-<img src="https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=apple&logoColor=white" alt="iOS" />
+<a href="https://flutter.dev"><img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" /></a>
+<a href="https://dart.dev"><img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" /></a>
+<a href="https://firebase.google.com"><img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" /></a>
+<a href="https://supabase.com"><img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" /></a>
+<a href="https://git-scm.com"><img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" /></a>
+<a href="https://github.com/features/actions"><img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" /></a>
+<a href="https://codemagic.io"><img src="https://img.shields.io/badge/Codemagic-1A1A2E?style=for-the-badge&logo=codemagic&logoColor=white" alt="Codemagic" /></a>
+<a href="https://developer.android.com"><img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android" /></a>
+<a href="https://developer.apple.com/ios/"><img src="https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=apple&logoColor=white" alt="iOS" /></a>
 
 </div>
 
